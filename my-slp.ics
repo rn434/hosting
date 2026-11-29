@@ -49,7 +49,9 @@ DTSTART;TZID=US/Central:20261202T173000
 DTEND;TZID=US/Central:20261202T183000
 DESCRIPTION:Link: https://docs.google.com/spreadsheets/d/1EpaJK0M8FCvl1Dr4
  kb6Dpnn71Zz7lsWWDL6YPyqYOwc/edit?gid=0#gid=0
-LOCATION:
+LOCATION:https://teams.microsoft.com/meet/2347180323527737?p=FcHOXywXAoRua
+ GQnR1 (https://teams.microsoft.com/meet/2347180323527737?p=FcHOXywXAoRuaGQ
+ nR1)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:AMP: Dr. Alexander Pantelyat\, discuss music and medicine
