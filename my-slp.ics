@@ -40,7 +40,13 @@ DTSTART;TZID=US/Central:20261201T180000
 DTEND;TZID=US/Central:20261201T190000
 DESCRIPTION:Link: https://docs.google.com/spreadsheets/d/1EpaJK0M8FCvl1Dr4
  kb6Dpnn71Zz7lsWWDL6YPyqYOwc/edit?gid=0#gid=0
-LOCATION:
+LOCATION:https://teams.microsoft.com/l/meetup-join/19%3ameeting_NGM0NWYwMj
+ EtNDBiZS00ODU4LTljYTctZmI5YTRiNmUzYmM4%40thread.v2/0?context=%7b%22Tid%22%
+ 3a%22a83dba53-124d-4d32-88f0-b72889a9e926%22%2c%22Oid%22%3a%22b80135ad-db0
+ 9-4a79-bb02-deceb2ae622d%22%7d  (https://teams.microsoft.com/l/meetup-join
+ /19%3ameeting_NGM0NWYwMjEtNDBiZS00ODU4LTljYTctZmI5YTRiNmUzYmM4%40thread.v2
+ /0?context=%7b%22Tid%22%3a%22a83dba53-124d-4d32-88f0-b72889a9e926%22%2c%22
+ Oid%22%3a%22b80135ad-db09-4a79-bb02-deceb2ae622d%22%7d)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:"Agitation & Aggression": Child and Adolescent Behavioral Health I
