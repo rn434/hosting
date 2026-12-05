@@ -138,6 +138,15 @@ LOCATION:https://teams.microsoft.com/meet/2347180323527737?p=FcHOXywXAoRua
  nR1)
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:SIGN journal club: POINTER trial + acute ischemic stroke managemen
+ t
+DTSTART;TZID=US/Central:20261208T120000
+DTEND;TZID=US/Central:20261208T130000
+DESCRIPTION:Link: https://docs.google.com/spreadsheets/d/1EpaJK0M8FCvl1Dr4
+ kb6Dpnn71Zz7lsWWDL6YPyqYOwc/edit?gid=0#gid=0
+LOCATION:MEC
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:AMP: Dr. Alexander Pantelyat\, discuss music and medicine
 DTSTART;TZID=US/Central:20261215T120000
 DTEND;TZID=US/Central:20261215T130000
